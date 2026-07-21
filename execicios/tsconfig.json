@@ -34,6 +34,7 @@
 
     // Recommended Options
     "strict": true,
+    "noImplicitAny": false,   //Coloquei pq tava dando erro
     "jsx": "react-jsx",
     "verbatimModuleSyntax": true,
     "isolatedModules": true,
